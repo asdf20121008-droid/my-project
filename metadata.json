@@ -1,0 +1,8 @@
+{
+  "name": "너를 위한 학폭 도우미의 사본",
+  "description": "AI를 활용하여 학교 폭력에 대한 익명 제보를 받고, 제보자에게 유용한 지원 정보를 제공하는 웹 애플리케이션입니다.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
